@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Batuhan Keskintas — Engineer · Project Manager · Safety Expert</title>
+  <meta name="description" content="Batuhan Keskintas — Functional Safety Engineer, Project Manager, and System Engineer specializing in AD/ADAS and ISO 26262 compliance." />
+  <meta name="author" content="Batuhan Keskintas" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Batuhan Keskintas — Personal Website" />
+  <meta property="og:description" content="Functional Safety Engineer & Project Manager specializing in automotive ADAS systems." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Doodle Background Canvas -->
+  <canvas id="doodle-canvas" aria-hidden="true"></canvas>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav__logo">BK ✦</a>
+    <ul class="nav__links" id="nav-links">
+      <li><a href="#about" class="nav__link" data-section="about">About</a></li>
+      <li><a href="#experience" class="nav__link" data-section="experience">Experience</a></li>
+      <li><a href="#skills" class="nav__link" data-section="skills">Skills</a></li>
+      <li><a href="#education" class="nav__link" data-section="education">Education</a></li>
+      <li><a href="#certifications" class="nav__link" data-section="certifications">Certs</a></li>
+      <li><a href="#contact" class="nav__link" data-section="contact">Contact</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <section class="section hero" id="hero" aria-label="Introduction">
+    <div class="hero__content">
+      <div class="hero__avatar-wrapper">
+        <div class="hero__avatar-blob" aria-hidden="true"></div>
+        <img
+          src="Batuhan.jpg"
+          alt="Photo of Batuhan Keskintas"
+          class="hero__avatar"
+          width="200"
+          height="200"
+          loading="eager"
+        />
+      </div>
+      <p class="hero__greeting">Hey there, I'm 👋</p>
+      <h1 class="hero__name">Batuhan Keskintas</h1>
+      <p class="hero__tagline">
+        Functional Safety Engineer driving ISO 26262 &amp; SOTIF compliance for next-generation ADAS platforms — blending engineering precision with a passion for social impact.
+      </p>
+      <div class="hero__roles" aria-label="Professional roles">
+        <span class="hero__role-tag">Project Management</span>
+        <span class="hero__role-tag">System Engineer</span>
+        <span class="hero__role-tag">FuSa / SOTIF</span>
+        <span class="hero__role-tag">AD / ADAS</span>
+        <span class="hero__role-tag">Rotarian</span>
+      </div>
+      <div class="hero__cta-group">
+        <a href="#contact" class="btn btn--primary">Get in Touch ✉</a>
+        <a href="#experience" class="btn btn--secondary">See My Work ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doodle Divider -->
+  <div class="doodle-divider" aria-hidden="true">
+    <svg viewBox="0 0 120 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M2 10 Q15 2, 30 10 T60 10 T90 10 T120 10" stroke="#3d3a36" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </svg>
+  </div>
+
+  <!-- ===== About ===== -->
+  <section class="section" id="about" aria-label="About me">
+    <h2 class="section__title reveal">About Me</h2>
+    <div class="about__content reveal">
+      <div class="about__text">
+        <p>
+          My professional experience has strengthened my passion for advancing my career in dynamic and innovative fields. With a strong foundation in engineering and a commitment to lifelong learning, I hold a Master's degree in Project Management, specializing in Agile Methodologies for Automotive Software, which equips me to effectively manage complex, safety-critical projects.
+        </p>
+        <p>
+          As a Functional Safety (FuSa) professional, I ensure compliance with ISO 26262 and SOTIF (ISO 21448) standards, driving the safety lifecycle for advanced automotive systems.
+        </p>
+        <p>
+          Beyond my technical role, I am deeply committed to social and environmental initiatives, integrating these values into my professional endeavors. By fostering collaboration and maintaining a conscientious approach, I aim to make a meaningful impact within and beyond.
+        </p>
+      </div>
+      <div class="about__info-card">
+        <div class="about__info-item">
+          <div class="about__info-icon">📍</div>
+          <div>
+            <span class="about__info-label">Location</span>
+            <span class="about__info-value">Warsaw, Mazowieckie, Poland</span>
+          </div>
+        </div>
+        <div class="about__info-item">
+          <div class="about__info-icon">📧</div>
+          <div>
+            <span class="about__info-label">Email</span>
+            <span class="about__info-value">
+              <a href="mailto:batuhan.keskintas93@gmail.com">batuhan.keskintas93@gmail.com</a>
+            </span>
+          </div>
+        </div>
+        <div class="about__info-item">
+          <div class="about__info-icon">📱</div>
+          <div>
+            <span class="about__info-label">Phone</span>
+            <span class="about__info-value">
+              <a href="tel:+48739531259">+48 739 531 259</a>
+            </span>
+          </div>
+        </div>
+        <div class="about__info-item">
+          <div class="about__info-icon">💼</div>
+          <div>
+            <span class="about__info-label">LinkedIn</span>
+            <span class="about__info-value">
+              <a href="https://www.linkedin.com/in/batuhan-k-724921130" target="_blank" rel="noopener noreferrer">batuhan-k-724921130</a>
+            </span>
+          </div>
+        </div>
+        <div class="about__info-item">
+          <div class="about__info-icon">🐙</div>
+          <div>
+            <span class="about__info-label">GitHub</span>
+            <span class="about__info-value">
+              <a href="https://github.com/BatuhanKeskintas" target="_blank" rel="noopener noreferrer">BatuhanKeskintas</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doodle Divider -->
+  <div class="doodle-divider" aria-hidden="true">
+    <svg viewBox="0 0 120 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M2 18 Q20 2, 40 12 T80 8 T118 14" stroke="#3d3a36" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </svg>
+  </div>
+
+  <!-- ===== Experience ===== -->
+  <section class="section" id="experience" aria-label="Work experience">
+    <h2 class="section__title reveal">Experience</h2>
+    <div class="timeline">
+
+      <!-- ZF Group — FuSa Engineer Spec II -->
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <h3 class="timeline__company">ZF Group</h3>
+          <p class="timeline__role">Functional Safety Engineer, Spec II — AD/ADAS</p>
+          <div class="timeline__meta">
+            <span class="timeline__meta-tag">📅 Apr 2023 – Present</span>
+            <span class="timeline__meta-tag">📍 Łódź, Poland</span>
+          </div>
+          <div class="timeline__project">
+            Development of an ADAS system for commercial vehicles, including an image processing unit, camera, MRR, and SRR to support L2/L3 ADAS functions.
+          </div>
+          <div class="timeline__desc">
+            <ul>
+              <li>Lead the Functional Safety Lifecycle in accordance with ISO 26262:2018</li>
+              <li>Contribute to Item Definition, HARA, and FSC activities</li>
+              <li>Drive safety concept development and define safety goals &amp; requirements</li>
+              <li>Collaborate with ADAS swim-lanes across the platform</li>
+              <li>Single point of contact with OEM — ensure safety deliverables</li>
+              <li>Created Tool Qualification and Classification Reports using Ansys Medini Analyze</li>
+              <li>Ensured compliance with tool confidence level requirements per ISO 26262 Part 8</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- ZF Group — System Engineer Spec I -->
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <h3 class="timeline__company">ZF Group</h3>
+          <p class="timeline__role">System Engineer, Spec I — FuSa/ADAS</p>
+          <div class="timeline__meta">
+            <span class="timeline__meta-tag">📅 Jun 2022 – Mar 2023</span>
+            <span class="timeline__meta-tag">📍 Łódź, Poland</span>
+          </div>
+          <div class="timeline__project">
+            Safety status of camera, radar, brake, and engine components; ADAS Safety engineer for longitudinal control functions (ACC &amp; AEB) following ISO 26262 standards.
+          </div>
+          <div class="timeline__desc">
+            <ul>
+              <li>Gathered validation status and safety impact of components</li>
+              <li>Reviewed results of validation tests carried out by the validation team</li>
+              <li>Checked for identified ALTISes in relation to SaGo, FSR, and ASIL Levels</li>
+              <li>Prepared safety releases and ensured component traceability</li>
+              <li>Prepared V&amp;V documents per ISO 26262 requirements</li>
+              <li>Automated Inhibition Releases and improved data traceability</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Accenture -->
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <h3 class="timeline__company">Accenture</h3>
+          <p class="timeline__role">Data Analyst</p>
+          <div class="timeline__meta">
+            <span class="timeline__meta-tag">📅 Dec 2021 – Jun 2022</span>
+            <span class="timeline__meta-tag">📍 Warsaw, Poland</span>
+          </div>
+          <div class="timeline__desc">
+            <ul>
+              <li>Reviewed and analysed data according to Client Policies and Procedures</li>
+              <li>Developed reports and dashboards to facilitate data-driven decision-making</li>
+              <li>Responded to contacts from users within agreed timelines and quality standards</li>
+              <li>Identified inefficiencies and suggested process improvement solutions</li>
+              <li>Gatekeeper PoC: Created and maintained analyst working hours and code usage tracking</li>
+              <li>Java Learning Team Implementor: Organized self-learning analyst teams</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- ITC -->
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <h3 class="timeline__company">ITC Invest Trading &amp; Consulting AG</h3>
+          <p class="timeline__role">Power Plant Engineer</p>
+          <div class="timeline__meta">
+            <span class="timeline__meta-tag">📅 Feb 2017 – Jan 2020</span>
+            <span class="timeline__meta-tag">📍 Eskisehir, Turkey</span>
+          </div>
+          <div class="timeline__desc">
+            <ul>
+              <li>Installation and commissioning of an 11.2 mW capacity power plant</li>
+              <li>Managed operations, maintenance, and an 8-person team in a high voltage power plant</li>
+              <li>Production planning and compliance execution</li>
+              <li>Implemented improvements for production efficiency and workplace safety</li>
+              <li>Ensured continuous service of gas-powered electrical energy engines and fault detection</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Roketsan -->
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <h3 class="timeline__company">Roketsan</h3>
+          <p class="timeline__role">Intern — Maintenance &amp; Repair</p>
+          <div class="timeline__meta">
+            <span class="timeline__meta-tag">📅 Aug 2015 – Sep 2015</span>
+            <span class="timeline__meta-tag">📍 Ankara, Turkey</span>
+          </div>
+          <div class="timeline__desc">
+            <ul>
+              <li>Worked in the maintenance and repair department</li>
+              <li>Obtained information about electronic components and UPS controls</li>
+              <li>Analyzed control and power circuits; monitored maintenance order processes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Karel -->
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <h3 class="timeline__company">Karel</h3>
+          <p class="timeline__role">Intern — Quality Control</p>
+          <div class="timeline__meta">
+            <span class="timeline__meta-tag">📅 Jul 2014 – Aug 2014</span>
+            <span class="timeline__meta-tag">📍 Ankara, Turkey</span>
+          </div>
+          <div class="timeline__desc">
+            <ul>
+              <li>Participated in quality control department</li>
+              <li>Controlled and tested product samples produced for Telekom, Arçelik, and Aselsan</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Doodle Divider -->
+  <div class="doodle-divider" aria-hidden="true">
+    <svg viewBox="0 0 120 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M2 10 Q30 2, 60 15 T118 8" stroke="#3d3a36" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </svg>
+  </div>
+
+  <!-- ===== Skills ===== -->
+  <section class="section" id="skills" aria-label="Professional skills">
+    <h2 class="section__title reveal">Skills &amp; Expertise</h2>
+    <div class="skills__grid">
+
+      <div class="skill-card reveal">
+        <div class="skill-card__icon">🛡️</div>
+        <h3 class="skill-card__title">Functional Safety</h3>
+        <ul class="skill-card__list">
+          <li class="skill-card__tag">ISO 26262</li>
+          <li class="skill-card__tag">SOTIF (ISO 21448)</li>
+          <li class="skill-card__tag">HARA</li>
+          <li class="skill-card__tag">FMEA</li>
+          <li class="skill-card__tag">Fault Tree Analysis</li>
+          <li class="skill-card__tag">Safety Lifecycle</li>
+        </ul>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card__icon">🚗</div>
+        <h3 class="skill-card__title">Automotive / ADAS</h3>
+        <ul class="skill-card__list">
+          <li class="skill-card__tag">AD / ADAS</li>
+          <li class="skill-card__tag">L2/L3 Functions</li>
+          <li class="skill-card__tag">ACC &amp; AEB</li>
+          <li class="skill-card__tag">Radar &amp; Camera</li>
+          <li class="skill-card__tag">MRR / SRR</li>
+          <li class="skill-card__tag">Image Processing</li>
+        </ul>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card__icon">🔧</div>
+        <h3 class="skill-card__title">Tools &amp; Methods</h3>
+        <ul class="skill-card__list">
+          <li class="skill-card__tag">Ansys Medini Analyze</li>
+          <li class="skill-card__tag">IBM DOORS</li>
+          <li class="skill-card__tag">Rhapsody</li>
+          <li class="skill-card__tag">Agile / Scrum</li>
+          <li class="skill-card__tag">V&amp;V Processes</li>
+          <li class="skill-card__tag">Data Analytics</li>
+        </ul>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card__icon">📊</div>
+        <h3 class="skill-card__title">Management</h3>
+        <ul class="skill-card__list">
+          <li class="skill-card__tag">Project Management</li>
+          <li class="skill-card__tag">Team Leadership</li>
+          <li class="skill-card__tag">OEM Communication</li>
+          <li class="skill-card__tag">Production Planning</li>
+          <li class="skill-card__tag">Process Improvement</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Languages -->
+    <div style="margin-top: var(--space-2xl);">
+      <h3 class="section__title reveal" style="font-size: 2rem;">Languages</h3>
+      <div class="languages__flex reveal">
+        <div class="lang-pill">
+          <span class="lang-pill__flag">🇹🇷</span>
+          <span class="lang-pill__name">Turkish</span>
+          <span class="lang-pill__level">Native</span>
+        </div>
+        <div class="lang-pill">
+          <span class="lang-pill__flag">🇬🇧</span>
+          <span class="lang-pill__name">English</span>
+          <span class="lang-pill__level">Professional</span>
+        </div>
+        <div class="lang-pill">
+          <span class="lang-pill__flag">🇩🇪</span>
+          <span class="lang-pill__name">German</span>
+          <span class="lang-pill__level">Elementary</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doodle Divider -->
+  <div class="doodle-divider" aria-hidden="true">
+    <svg viewBox="0 0 120 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M2 14 Q20 4, 40 16 T80 6 T118 12" stroke="#3d3a36" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </svg>
+  </div>
+
+  <!-- ===== Education ===== -->
+  <section class="section" id="education" aria-label="Education">
+    <h2 class="section__title reveal">Education</h2>
+    <div class="education__grid">
+
+      <div class="edu-card reveal">
+        <div class="edu-card__icon">🎓</div>
+        <h3 class="edu-card__school">Akademia Ekonomiczno-Humanistyczna w Warszawie</h3>
+        <p class="edu-card__degree">Master's Degree — Project Management</p>
+        <p class="edu-card__year">2021 – 2023</p>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-card__icon">💻</div>
+        <h3 class="edu-card__school">42 Wolfsburg</h3>
+        <p class="edu-card__degree">Computer Software Engineering</p>
+        <p class="edu-card__year">2021 – 2023</p>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-card__icon">⚡</div>
+        <h3 class="edu-card__school">Baskent University</h3>
+        <p class="edu-card__degree">Faculty of Engineering — Electrical &amp; Electronics Engineering</p>
+        <p class="edu-card__year">2012 – 2016</p>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-card__icon">📖</div>
+        <h3 class="edu-card__school">Baskent University</h3>
+        <p class="edu-card__degree">English Preparatory Class</p>
+        <p class="edu-card__year">2011 – 2012</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Doodle Divider -->
+  <div class="doodle-divider" aria-hidden="true">
+    <svg viewBox="0 0 120 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M2 10 Q15 2, 30 10 T60 10 T90 10 T120 10" stroke="#3d3a36" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </svg>
+  </div>
+
+  <!-- ===== Certifications ===== -->
+  <section class="section" id="certifications" aria-label="Certifications">
+    <h2 class="section__title reveal">Certifications</h2>
+    <div class="certs__list">
+
+      <div class="cert-item reveal">
+        <div class="cert-item__badge">🏅</div>
+        <p class="cert-item__text">Medini Analyze for FMEA based on Rhapsody Architectures</p>
+      </div>
+
+      <div class="cert-item reveal">
+        <div class="cert-item__badge">🏅</div>
+        <p class="cert-item__text">Functional Safety for Electronic Hardware Safety Analysis</p>
+      </div>
+
+      <div class="cert-item reveal">
+        <div class="cert-item__badge">🏅</div>
+        <p class="cert-item__text">SOTIF Module 2 — Structural Analysis, SOTIF Analysis &amp; Modifications/Measures</p>
+      </div>
+
+      <div class="cert-item reveal">
+        <div class="cert-item__badge">🏅</div>
+        <p class="cert-item__text">PM 4.0 — Agile Mindset &amp; Methods in Project Management</p>
+      </div>
+
+      <div class="cert-item reveal">
+        <div class="cert-item__badge">🏅</div>
+        <p class="cert-item__text">DOORS — Requirements Management System</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Doodle Divider -->
+  <div class="doodle-divider" aria-hidden="true">
+    <svg viewBox="0 0 120 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M2 18 Q20 2, 40 12 T80 8 T118 14" stroke="#3d3a36" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </svg>
+  </div>
+
+  <!-- ===== Contact ===== -->
+  <section class="section contact" id="contact" aria-label="Contact information">
+    <h2 class="section__title reveal">Let's Connect</h2>
+    <p class="contact__intro reveal">
+      Whether you want to discuss functional safety, automotive innovation, or a project collaboration — feel free to reach out!
+    </p>
+    <div class="contact__grid reveal">
+      <a href="mailto:batuhan.keskintas93@gmail.com" class="contact__card" aria-label="Send email">
+        <div class="contact__card-icon">✉️</div>
+        <div>
+          <span class="contact__card-label">Email</span>
+          <span class="contact__card-value">batuhan.keskintas93@gmail.com</span>
+        </div>
+      </a>
+      <a href="tel:+48739531259" class="contact__card" aria-label="Call phone">
+        <div class="contact__card-icon">📱</div>
+        <div>
+          <span class="contact__card-label">Phone</span>
+          <span class="contact__card-value">+48 739 531 259</span>
+        </div>
+      </a>
+      <a href="https://www.linkedin.com/in/batuhan-k-724921130" target="_blank" rel="noopener noreferrer" class="contact__card" aria-label="LinkedIn profile">
+        <div class="contact__card-icon">💼</div>
+        <div>
+          <span class="contact__card-label">LinkedIn</span>
+          <span class="contact__card-value">Batuhan Keskintas</span>
+        </div>
+      </a>
+      <a href="https://github.com/BatuhanKeskintas" target="_blank" rel="noopener noreferrer" class="contact__card" aria-label="GitHub profile">
+        <div class="contact__card-icon">🐙</div>
+        <div>
+          <span class="contact__card-label">GitHub</span>
+          <span class="contact__card-value">BatuhanKeskintas</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer" role="contentinfo">
+    <p class="footer__doodle">~ crafted with care & a bit of doodle magic ~</p>
+    <div class="footer__social">
+      <a href="https://www.linkedin.com/in/batuhan-k-724921130" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn">💼</a>
+      <a href="https://github.com/BatuhanKeskintas" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="GitHub">🐙</a>
+      <a href="mailto:batuhan.keskintas93@gmail.com" class="footer__social-link" aria-label="Email">✉️</a>
+    </div>
+    <p class="footer__copy">&copy; 2025 Batuhan Keskintas. All rights reserved.</p>
+  </footer>
+
+  <!-- Music Player -->
+  <div class="music-player" id="music-player" aria-label="Ambient music player">
+    <button class="music-player__toggle" id="music-toggle" aria-label="Play sunset music">
+      <span class="music-player__icon" id="music-icon">🎵</span>
+    </button>
+    <div class="music-player__controls" id="music-controls">
+      <span class="music-player__label">Sunset Vibes</span>
+      <input type="range" class="music-player__volume" id="music-volume" min="0" max="100" value="30" aria-label="Volume" />
+      <span class="music-player__vol-label" id="vol-label">30%</span>
+    </div>
+  </div>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
